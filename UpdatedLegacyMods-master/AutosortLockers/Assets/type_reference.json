@@ -348,7 +348,7 @@
     "Value": 807
   },
   {
-    "Name": "Stillsuit",
+    "Name": "WaterFiltrationSuit",
     "Value": 808
   },
   {
@@ -1044,7 +1044,7 @@
     "Value": 4514
   },
   {
-    "Name": "StillsuitWater",
+    "Name": "WaterFiltrationSuitWater",
     "Value": 4515
   },
   {
@@ -1200,7 +1200,695 @@
     "Value": 2512
   },
   {
+    "Name": "Thumper",
+    "Value": 530
+  },
+  {
+    "Name": "TeleportationTool",
+    "Value": 531
+  },
+  {
+    "Name": "MetalDetector",
+    "Value": 532
+  },
+  {
+    "Name": "FlashlightHelmet",
+    "Value": 533
+  },
+  {
+    "Name": "ColdSuit",
+    "Value": 810
+  },
+  {
+    "Name": "ColdSuitGloves",
+    "Value": 811
+  },
+  {
+    "Name": "ColdSuitHelmet",
+    "Value": 812
+  },
+  {
+    "Name": "SuitBoosterTank",
+    "Value": 813
+  },
+  {
+    "Name": "SeaMonkeyEgg",
+    "Value": 1291
+  },
+  {
+    "Name": "ArcticRayEgg",
+    "Value": 1292
+  },
+  {
+    "Name": "BruteSharkEgg",
+    "Value": 1294
+  },
+  {
+    "Name": "LilyPaddlerEgg",
+    "Value": 1296
+  },
+  {
+    "Name": "PinnacaridEgg",
+    "Value": 1298
+  },
+  {
+    "Name": "SquidSharkEgg",
+    "Value": 1310
+  },
+  {
+    "Name": "TitanHolefishEgg",
+    "Value": 1312
+  },
+  {
+    "Name": "TrivalveBlueEgg",
+    "Value": 1314
+  },
+  {
+    "Name": "TrivalveYellowEgg",
+    "Value": 1315
+  },
+  {
+    "Name": "BrinewingEgg",
+    "Value": 1318
+  },
+  {
+    "Name": "CryptosuchusEgg",
+    "Value": 1320
+  },
+  {
+    "Name": "GlowWhaleEgg",
+    "Value": 1322
+  },
+  {
+    "Name": "JellyfishEgg",
+    "Value": 1324
+  },
+  {
+    "Name": "PenguinEgg",
+    "Value": 1326
+  },
+  {
+    "Name": "RockPuncherEgg",
+    "Value": 1328
+  },
+  {
+    "Name": "WeatherBalloon",
+    "Value": 1561
+  },
+  {
+    "Name": "PosterSpyPenguin",
+    "Value": 1830
+  },
+  {
+    "Name": "PosterMotivational",
+    "Value": 1837
+  },
+  {
+    "Name": "PosterSeatruck",
+    "Value": 1838
+  },
+  {
+    "Name": "PosterJeremiahNoBirds",
+    "Value": 1842
+  },
+  {
+    "Name": "PictureFredPengling",
+    "Value": 1843
+  },
+  {
+    "Name": "PosterLilArchitect",
+    "Value": 1840
+  },
+  {
+    "Name": "PictureLilKids1",
+    "Value": 1841
+  },
+  {
+    "Name": "PictureVinhPostcard",
+    "Value": 1844
+  },
+  {
+    "Name": "PictureSamPotato",
+    "Value": 1845
+  },
+  {
+    "Name": "PosterSeatruck2",
+    "Value": 1848
+  },
+  {
+    "Name": "EmmanuelPendulum",
+    "Value": 1846
+  },
+  {
+    "Name": "FredShavingKit",
+    "Value": 1847
+  },
+  {
+    "Name": "PosterMercury",
+    "Value": 1849
+  },
+  {
+    "Name": "PicturePotatoPortrait",
+    "Value": 1850
+  },
+  {
+    "Name": "PictureLilKids2",
+    "Value": 1851
+  },
+  {
+    "Name": "PosterMotivational2",
+    "Value": 1852
+  },
+  {
+    "Name": "PosterMotivational3",
+    "Value": 1853
+  },
+  {
+    "Name": "PosterVesper",
+    "Value": 1854
+  },
+  {
+    "Name": "PictureVinhBiologyArt",
+    "Value": 1857
+  },
+  {
+    "Name": "PictureDanielleAbstractArt",
+    "Value": 1858
+  },
+  {
+    "Name": "SamNecklace",
+    "Value": 1859
+  },
+  {
+    "Name": "PictureSamHand",
+    "Value": 1868
+  },
+  {
+    "Name": "HoverbikeJumpModule",
+    "Value": 2130
+  },
+  {
+    "Name": "SeaTruckUpgradeAfterburner",
+    "Value": 2131
+  },
+  {
+    "Name": "SeaTruckUpgradeThruster",
+    "Value": 2132
+  },
+  {
+    "Name": "SeaTruckUpgradeEnergyEfficiency",
+    "Value": 2133
+  },
+  {
+    "Name": "SeaTruckUpgradePerimeterDefense",
+    "Value": 2134
+  },
+  {
+    "Name": "SeaTruckUpgradeHorsePower",
+    "Value": 2135
+  },
+  {
+    "Name": "SeaTruckUpgradeHull1",
+    "Value": 2136
+  },
+  {
+    "Name": "SeaTruckUpgradeHull2",
+    "Value": 2137
+  },
+  {
+    "Name": "SeaTruckUpgradeHull3",
+    "Value": 2138
+  },
+  {
+    "Name": "HoverbikeIceWormReductionModule",
+    "Value": 2139
+  },
+  {
+    "Name": "RockPuncher",
+    "Value": 2533
+  },
+  {
+    "Name": "Penguin",
+    "Value": 2566
+  },
+  {
+    "Name": "GlowWhale",
+    "Value": 2567
+  },
+  {
+    "Name": "Pinnacarid",
+    "Value": 2569
+  },
+  {
+    "Name": "ArcticRay",
+    "Value": 2572
+  },
+  {
+    "Name": "SpinnerFish",
+    "Value": 2571
+  },
+  {
+    "Name": "Symbiote",
+    "Value": 2573
+  },
+  {
+    "Name": "PenguinBaby",
+    "Value": 2575
+  },
+  {
+    "Name": "TrivalveBlue",
+    "Value": 2577
+  },
+  {
+    "Name": "TrivalveYellow",
+    "Value": 2598
+  },
+  {
+    "Name": "ArcticPeeper",
+    "Value": 2578
+  },
+  {
+    "Name": "NootFish",
+    "Value": 2585
+  },
+  {
+    "Name": "Brinewing",
+    "Value": 2586
+  },
+  {
+    "Name": "Triops",
+    "Value": 2587
+  },
+  {
+    "Name": "SquidShark",
+    "Value": 2588
+  },
+  {
+    "Name": "SeamonkeyBaby",
+    "Value": 2589
+  },
+  {
+    "Name": "SnowStalkerBaby",
+    "Value": 2592
+  },
+  {
+    "Name": "FeatherFish",
+    "Value": 2593
+  },
+  {
+    "Name": "FeatherFishRed",
+    "Value": 2594
+  },
+  {
+    "Name": "Jellyfish",
+    "Value": 2599
+  },
+  {
+    "Name": "DiscusFish",
+    "Value": 2600
+  },
+  {
+    "Name": "Cryptosuchus",
+    "Value": 2602
+  },
+  {
+    "Name": "BlueJeweledDisk",
+    "Value": 3011
+  },
+  {
+    "Name": "GreenJeweledDisk",
+    "Value": 3012
+  },
+  {
+    "Name": "PurpleJeweledDisk",
+    "Value": 3013
+  },
+  {
+    "Name": "RedJeweledDisk",
+    "Value": 3014
+  },
+  {
+    "Name": "GenericSpiral",
+    "Value": 3078
+  },
+  {
+    "Name": "GenericRibbon",
+    "Value": 3079
+  },
+  {
+    "Name": "KelpRootPustule",
+    "Value": 3092
+  },
+  {
+    "Name": "SnowStalkerFruit",
+    "Value": 3133
+  },
+  {
+    "Name": "HeatFruit",
+    "Value": 3542
+  },
+  {
+    "Name": "SnowStalkerFur",
+    "Value": 3543
+  },
+  {
+    "Name": "KelpRootPustuleSeed",
+    "Value": 3545
+  },
+  {
+    "Name": "LeafyFruit",
+    "Value": 3546
+  },
+  {
+    "Name": "IceFruit",
+    "Value": 3547
+  },
+  {
+    "Name": "TwistyBridgesMushroomChunk",
+    "Value": 3548
+  },
+  {
+    "Name": "FrozenRiverPlant2Seeds",
+    "Value": 3549
+  },
+  {
+    "Name": "GenericSpiralChunk",
+    "Value": 3550
+  },
+  {
+    "Name": "DeepLilyShroomSeed",
+    "Value": 3551
+  },
+  {
+    "Name": "CookedSpinnerfish",
+    "Value": 4525
+  },
+  {
+    "Name": "CookedSymbiote",
+    "Value": 4526
+  },
+  {
+    "Name": "CookedArcticPeeper",
+    "Value": 4527
+  },
+  {
+    "Name": "CookedArrowRay",
+    "Value": 4528
+  },
+  {
+    "Name": "CookedNootFish",
+    "Value": 4529
+  },
+  {
+    "Name": "CookedTriops",
+    "Value": 4530
+  },
+  {
+    "Name": "CookedFeatherFish",
+    "Value": 4531
+  },
+  {
+    "Name": "CookedFeatherFishRed",
+    "Value": 4532
+  },
+  {
+    "Name": "CookedDiscusFish",
+    "Value": 4533
+  },
+  {
+    "Name": "WaterPurificationTablet",
+    "Value": 4534
+  },
+  {
+    "Name": "SpicyFruitSalad",
+    "Value": 4535
+  },
+  {
+    "Name": "CuredSpinnerfish",
+    "Value": 4614
+  },
+  {
+    "Name": "CuredSymbiote",
+    "Value": 4615
+  },
+  {
+    "Name": "CuredArcticPeeper",
+    "Value": 4616
+  },
+  {
+    "Name": "CuredArrowRay",
+    "Value": 4617
+  },
+  {
+    "Name": "CuredNootFish",
+    "Value": 4618
+  },
+  {
+    "Name": "CuredTriops",
+    "Value": 4619
+  },
+  {
+    "Name": "CuredFeatherFish",
+    "Value": 4620
+  },
+  {
+    "Name": "CuredFeatherFishRed",
+    "Value": 4621
+  },
+  {
+    "Name": "CuredDiscusFish",
+    "Value": 4622
+  },
+  {
+    "Name": "PosterAlterraBounty",
+    "Value": 8036
+  },
+  {
+    "Name": "SpyPenguin",
+    "Value": 8030
+  },
+  {
+    "Name": "SpyPenguinRemote",
+    "Value": 8033
+  },
+  {
+    "Name": "HydraulicFluid",
+    "Value": 8044
+  },
+  {
+    "Name": "PosterParvan",
+    "Value": 8047
+  },
+  {
+    "Name": "PosterBunkerCommunity",
+    "Value": 8050
+  },
+  {
+    "Name": "SpyPenguinMap",
+    "Value": 8051
+  },
+  {
+    "Name": "PosterZetaRollerDerby",
+    "Value": 8052
+  },
+  {
+    "Name": "PosterSpyPenguinConcepts",
+    "Value": 8053
+  },
+  {
+    "Name": "PosterBoardgame",
+    "Value": 8054
+  },
+  {
+    "Name": "PosterHangInThere",
+    "Value": 8055
+  },
+  {
     "Name": "Cutefish",
     "Value": 2538
+  },
+  {
+    "Name": "ArrowRay",
+    "Value": 2579
+  },
+  {
+    "Name": "Rockgrub",
+    "Value": 2527
+  },
+  {
+    "Name": "TreeMushroomPiece",
+    "Value": 3505
+  },
+  {
+    "Name": "GenericRibbonSeed",
+    "Value": 3544
+  },
+  {
+    "Name": "SmallMaroonPlantSeed",
+    "Value": 3552
+  },
+  {
+    "Name": "DeepLilyShroom",
+    "Value": 3107
+  },
+  {
+    "Name": "SnowStalkerPlantLeaf",
+    "Value": 3135
+  },
+  {
+    "Name": "LilyPadResource",
+    "Value": 8005
+  },
+  {
+    "Name": "SnowBall",
+    "Value": 4020
+  },
+  {
+    "Name": "JumperEggUndiscovered",
+    "Value": 1274
+  },
+  {
+    "Name": "BonesharkEggUndiscovered",
+    "Value": 1275
+  },
+  {
+    "Name": "CrashEggUndiscovered",
+    "Value": 1282
+  },
+  {
+    "Name": "ArcticRayEggUndiscovered",
+    "Value": 1293
+  },
+  {
+    "Name": "BruteSharkEggUndiscovered",
+    "Value": 1295
+  },
+  {
+    "Name": "LilyPaddlerEggUndiscovered",
+    "Value": 1297
+  },
+  {
+    "Name": "PinnacaridEggUndiscovered",
+    "Value": 1299
+  },
+  {
+    "Name": "SquidSharkEggUndiscovered",
+    "Value": 1311
+  },
+  {
+    "Name": "TitanHolefishEggUndiscovered",
+    "Value": 1313
+  },
+  {
+    "Name": "TrivalveBlueEggUndiscovered",
+    "Value": 1316
+  },
+  {
+    "Name": "TrivalveYellowEggUndiscovered",
+    "Value": 1317
+  },
+  {
+    "Name": "BrinewingEggUndiscovered",
+    "Value": 1319
+  },
+  {
+    "Name": "CryptosuchusEggUndiscovered",
+    "Value": 1321
+  },
+  {
+    "Name": "GlowWhaleEggUndiscovered",
+    "Value": 1323
+  },
+  {
+    "Name": "JellyfishEggUndiscovered",
+    "Value": 1325
+  },
+  {
+    "Name": "PenguinEggUndiscovered",
+    "Value": 1327
+  },
+  {
+    "Name": "RockPuncherEggUndiscovered",
+    "Value": 1329
+  },
+  {
+    "Name": "QuantumLocker",
+    "Value": 1567
+  },
+  {
+    "Name": "PictureSamDanielleHappy",
+    "Value": 1855
+  },
+  {
+    "Name": "PosterSpyPenguinBlueprint",
+    "Value": 8056
+  },
+  {
+    "Name": "PrecursorNPCOrgans",
+    "Value": 8014
+  },
+  {
+    "Name": "PrecursorNPCTissue",
+    "Value": 8015
+  },
+  {
+    "Name": "PrecursorNPCSkeleton",
+    "Value": 8016
+  },
+  {
+    "Name": "PrecursorNPCComputerCore",
+    "Value": 8017
+  },
+  {
+    "Name": "RadioTowerPPU",
+    "Value": 8039
+  },
+  {
+    "Name": "RadioTowerTOM",
+    "Value": 8045
+  },
+  {
+    "Name": "FrozenCreatureAntidote",
+    "Value": 8049
+  },
+  {
+    "Name": "FrozenRiverPlant1",
+    "Value": 3120
+  },
+  {
+    "Name": "FrozenRiverPlant2",
+    "Value": 3121
+  },
+  {
+    "Name": "SeaTruckFabricatorModule",
+    "Value": 2008
+  },
+  {
+    "Name": "SeaTruckPlanterModule",
+    "Value": 2009
+  },
+  {
+    "Name": "SeaTruckStorageModule",
+    "Value": 2010
+  },
+  {
+    "Name": "SeaTruckAquariumModule",
+    "Value": 2011
+  },
+  {
+    "Name": "SeaTruckDockingModule",
+    "Value": 2012
+  },
+  {
+    "Name": "SeaTruckSleeperModule",
+    "Value": 2013
+  },
+  {
+    "Name": "SeaTruckTeleportationModule",
+    "Value": 2014
+  },
+  {
+    "Name": "ExosuitClawArmModule",
+    "Value": 2118
   }
 ]

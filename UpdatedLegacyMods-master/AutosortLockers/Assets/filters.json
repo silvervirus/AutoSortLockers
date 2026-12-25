@@ -1,720 +1,573 @@
 [
   {
-    "Category": "",
+    "Category": "Fish and Small Fauna",
     "Types": [
-      3021
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      34
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      59
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      3063
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      504
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      61
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      27
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      3034
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      35
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      44
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      7
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      32
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      3502
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      23
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      3035
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      65
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      36
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      42
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      3
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      4514
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      2530
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      3010
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      15
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      21
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      1547
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      53
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      4210
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      66
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      4209
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      68
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      8
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      40
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      62
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      54
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      2
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      69
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      41
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      56
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      43
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      1
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      64
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      52
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      9
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      17
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      28
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      3504
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      57
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      3501
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      16
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      30
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      63
-    ]
-  },
-  {
-    "Category": "",
-    "Types": [
-      33
-    ]
-  },
-
-  {
-    "Category": "Food",
-    "Types": [
-      4506,
-      4509,
-      4510,
-      4504,
-      4503,
-      4512,
-      4507,
-      4519,
-      4518,
-      4511,
-      4502,
-      4505,
-      4508,
-      4517,
-      4604,
-      4607,
-      4608,
-      4602,
-      4601,
-      4610,
-      4605,
-      4613,
-      4612,
-      4609,
-      4600,
-      4603,
-      4606,
-      4611,
-      4513,
-      4520,
-      4521,
-      4522,
-      3506,
-      3513,
-      3516,
-      3514
-    ]
-  },
-  {
-    "Category": "Water",
-    "Types": [
-      4516,
-      4523,
-      4501,
-      4500,
-      4515
-    ]
-  },
-  {
-    "Category": "Plants & Seeds",
-    "Types": [
-      3509,
-      3520,
-      3506,
-      2529,
-      2503,
-      3531,
-      3529,
-      3525,
-      3513,
-      3524,
-      3503,
-      3516,
-      3517,
-      3527,
-      3507,
-      3530,
-      3528,
-      3511,
-      3518,
-      3540,
-      3521,
-      3512,
-      3533,
-      3523,
-      3508,
-      3514,
-      3534,
-      3535,
-      3536,
-      3532,
-      3539,
-      3526,
-      3537,
-      3522,
-      3515,
-      3541,
-      3519,
-      3538,
-      3510
+      "Bladderfish",
+      "Boomerang",
+      "DiscusFish",
+      "FeatherFish",
+      "Spinefish",
+      "Symbiote",
+      "FeatherFishRed",
+      "Hoopfish",
+      "SpinnerFish",
+      "NootFish",
+      "Triops",
+      "ArcticPeeper",
+      "ArrowRay",
+      "Rockgrub",
+      "PenguinBaby"
     ]
   },
   {
     "Category": "Metals",
     "Types": [
-      7,
-      21,
-      8,
-      40,
-      54,
-      2,
-      69,
-      28,
-      16
-    ]
-  },
-  {
-    "Category": "Electronics",
-    "Types": [
-      34,
-      44,
-      32,
-      65,
-      64,
-      33
-    ]
-  },
-  {
-    "Category": "Batteries",
-    "Types": [
-      504,
-      43,
-      4210,
-      4209
-    ]
-  },
-  {
-    "Category": "Natural Materials",
-    "Types": [
-      2530,
-      3502,
-      3035,
-      3021,
-      3501,
-      3034,
-      35,
-      9,
-      3063,
-      3504,
-      3010
+      "ScrapMetal",
+      "Lead",
+      "Titanium",
+      "Gold",
+      "Silver",
+      "TitaniumIngot",
+      "PlasteelIngot",
+      "Magnetite",
+      "Nickel",
+      "Copper",
+      "Lithium",
+      "Magnesium",
+      "MercuryOre",
+      "Uranium"
     ]
   },
   {
     "Category": "Synthetic Materials",
     "Types": [
-      59,
-      57,
-      61,
-      27,
-      42,
-      3,
-      15,
-      1547,
-      53,
-      62,
-      56,
-      66,
-      17,
-      30,
-      41
+      "FiberMesh",
+      "Glass",
+      "Silicone",
+      "EnameledGlass",
+      "AramidFibers",
+      "FirstAidKit",
+      "SnowStalkerFur"
+    ]
+  },
+  {
+    "Category": "Chemicals",
+    "Types": [
+      "WaterPurificationTablet",
+      "HydrochloricAcid",
+      "Polyaniline",
+      "Benzene",
+      "Lubricant",
+      "HydraulicFluid",
+      "Salt",
+      "Bleach",
+      "CrashPowder",
+      "HatchingEnzymes",
+      "BloodOil",
+      "SnowBall"
+    ]
+  },
+  {
+    "Category": "Electronics",
+    "Types": [
+      "CopperWire",
+      "WiringKit",
+      "AdvancedWiringKit",
+      "ComputerChip",
+      "ReactorRod",
+      "DepletedReactorRod",
+      "PrecursorIonCrystal",
+      "Aerogel"
     ]
   },
   {
     "Category": "Crystal Materials",
     "Types": [
-      52,
-      36,
-      68,
-      1,
-      23,
-      63
+      "Quartz",
+      "Diamond",
+      "UraniniteCrystal",
+      "Kyanite",
+      "AluminumOxide",
+      "Sulphur",
+      "PrecursorIonCrystalMatrix"
     ]
   },
   {
-    "Category": "Fish",
+    "Category": "Plants and Seeds",
     "Types": [
-      2515,
-      2510,
-      2554,
-      2513,
-      2555,
-      2507,
-      2501,
-      2531,
-      2546,
-      2516,
-      2505,
-      2504,
-      2519,
-      2520,
-      2522,
-      2534,
-      2550,
-      2539,
-      2509,
-      2523,
-      2517,
-      2502,
-      2551,
-      2535,
-      2506,
-      2518,
-      2524,
-      2545,
-      2512,
-      2538
-    ]
-  },
-  {
-    "Category": "Eggs",
-    "Types": [
-      1266,
-      1267,
-      1283,
-      1281,
-      1285,
-      1269,
-      1265,
-      1263,
-      1287,
-      1262,
-      1261,
-      1259,
-      1264,
-      1268,
-      1260,
-      1258,
-      1253,
-      1252,
-      1251,
-      1255,
-      1257,
-      1254,
-      1250,
-      1256,
-      1270,
-      1271,
-      1272,
-      1273,
-      1274,
-      1275,
-      1276,
-      1277,
-      1278,
-      1279,
-      1280,
-      1281,
-      1282,
-      1283,
-      1284,
-      1285,
-      1286,
-      1287,
-      1288,
-      1289,
-      1290
-    ]
-  },
-  {
-    "Category": "Tools",
-    "Types": [
-      513,
-      508,
-      509,
-      527,
-      800,
-      517,
-      528,
-      524,
-      754,
-      507,
-      758,
-      801,
-      505,
-      761,
-      762,
-      515,
-      526,
-      757,
-      807,
-      523,
-      751,
-      759,
-      755,
-      750,
-      1807
+      "HeatFruit",
+      "FrozenRiverPlant2Seeds",
+      "LeafyFruit",
+      "CreepvinePiece",
+      "CreepvineSeedCluster",
+      "SnowStalkerFruit",
+      "SmallMaroonPlantSeed",
+      "TwistyBridgesMushroomChunk",
+      "HangingFruit",
+      "JellyPlantSeed",
+      "RedBushSeed",
+      "Melon",
+      "MelonSeed",
+      "GenericRibbonSeed",
+      "GenericSpiralChunk",
+      "DeepLilyShroomSeed",
+      "TreeMushroomPiece",
+      "OrangeMushroomSpore",
+      "OrangePetalsPlantSeed",
+      "PinkFlowerSeed",
+      "PinkMushroomSpore",
+      "PurpleBrainCoralPiece",
+      "PurpleBranchesSeed",
+      "PurpleFanSeed",
+      "PurpleRattleSpore",
+      "PurpleStalkSeed",
+      "PurpleTentacleSeed",
+      "PurpleVasePlantSeed",
+      "PurpleVegetable",
+      "RedBasketPlantSeed",
+      "RedConePlantSeed",
+      "RedGreenTentacleSeed",
+      "RedRollPlantSeed",
+      "SeaCrownSeed",
+      "ShellGrassSeed",
+      "SmallFanSeed",
+      "SmallMelon",
+      "SnakeMushroomSpore",
+      "SpikePlantSeed",
+      "SpottedLeavesPlantSeed",
+      "WhiteMushroomSpore",
+      "BulboTreePiece",
+      "DeepLilyShroom",
+      "SnowStalkerPlantLeaf",
+      "FrozenRiverPlant2",
+      "FrozenRiverPlant1",
+      "JeweledDiskPiece",
+      "JellyPlant",
+      "KelpRootPustule",
+      "KelpRootPustuleSeed",
+      "LilyPadResource",
+      "GenericRibbon",
+      "IceFruit"
     ]
   },
   {
     "Category": "Equipment",
     "Types": [
-      525,
-      518,
-      512,
-      502,
-      804,
-      803,
-      521,
-      520,
-      519,
-      522,
-      529,
-      808,
-      806,
-      503,
-      805
+      "Fins",
+      "SwimChargeFins",
+      "UltraGlideFins",
+      "Tank",
+      "DoubleTank",
+      "HighCapacityTank",
+      "PlasteelTank",
+      "Compass",
+      "Rebreather",
+      "ColdSuit",
+      "ColdSuitHelmet",
+      "ColdSuitGloves",
+      "MapRoomHUDChip",
+      "ReinforcedGloves",
+      "ReinforcedDiveSuit",
+      "WaterFiltrationSuit",
+      "FlashlightHelmet",
+      "SuitBoosterTank",
+      "BagEquipment1",
+      "BagEquipment2",
+      "BagEquipment3",
+      "SuperBag"
     ]
   },
   {
-    "Category": "Mysterious Tablets",
+    "Category": "Tools",
     "Types": [
-      4201,
-      4202,
-      4204
+      "Knife",
+      "HeatBlade",
+      "Flashlight",
+      "Builder",
+      "AirBladder",
+      "DiveReel",
+      "Scanner",
+      "FireExtinguisher",
+      "Welder",
+      "Seaglide",
+      "Flare",
+      "StasisRifle",
+      "PropulsionCannon",
+      "RepulsionCannon",
+      "Gravsphere",
+      "LaserCutter",
+      "MetalDetector",
+      "TeleportationTool",
+      "CustomFireExtinguisher",
+      "CustomStasisRifle",
+      "CustomRepulsionCannon"
     ]
   },
   {
-    "Category": "Scanner Room Upgrades",
+    "Category": "Deployables",
     "Types": [
-      2250,
-      2251,
-      5527
+      "Beacon",
+      "SpyPenguin",
+      "Pipe",
+      "PipeSurfaceFloater",
+      "Constructor",
+      "SmallStorage",
+      "LEDLight",
+      "Thumper",
+      "QuantumLocker",
+      "SpyPenguinRemote"
     ]
   },
   {
-    "Category": "General Upgrades",
+    "Category": "Batteries",
     "Types": [
-      1501,
-      1516,
-      2105,
-      2101,
-      2103
+      "Battery",
+      "PowerCell",
+      "LithiumIonBattery",
+      "PrecursorIonBattery",
+      "PrecursorIonPowerCell",
+      "BloodOilBattery",
+      "BloodOilPowerCell",
+      "EnzymeBattery",
+      "EnzymePowerCell",
+      "IonizedKyaniteBattery",
+      "IonizedKyanitePowerCell",
+      "lithiumBattery",
+      "LithiumPowerCell",
+      "MagnesiumBattery",
+      "MagnesiumPowerCell",
+      "MagnetiteBattery",
+      "MagnetitePowerCell",
+      "MercuryBattery",
+      "MercuryPowerCell",
+      "DeepBattery",
+      "DeepPowerCell",
+      "NuclearBattery",
+      "NuclearPowerCell",
+      "RubyBattery",
+      "RubyPowerCell",
+      "SulfurnickelBattery",
+      "SulfurnickelPowerCell"
     ]
   },
   {
-    "Category": "Seamoth Upgrades",
+    "Category": "Creature Eggs",
     "Types": [
-      2104,
-      2100,
-      2102,
-      2110,
-      2112,
-      2113,
-      2114,
-      2109
+      "ArcticRayEgg",
+      "BrinewingEgg",
+      "BruteSharkEgg",
+      "CryptosuchusEgg",
+      "GlowWhaleEgg",
+      "LilyPaddlerEgg",
+      "PenguinEgg",
+      "PinnacaridEgg",
+      "RockPuncherEgg",
+      "SeaMonkeyEgg",
+      "ShockerEgg",
+      "SquidSharkEgg",
+      "TitanHolefishEgg",
+      "TrivalveBlueEgg",
+      "TrivalveYellowEgg",
+      "JellyfishEgg",
+      "CrashEgg",
+      "BonesharkEgg",
+      "JumperEgg",
+      "ArcticRayEggUndiscovered",
+      "BrinewingEggUndiscovered",
+      "BruteSharkEggUndiscovered",
+      "CrashEggUndiscovered",
+      "CryptosuchusEggUndiscovered",
+      "GlowWhaleEggUndiscovered",
+      "JellyfishEggUndiscovered",
+      "LilyPaddlerEggUndiscovered",
+      "PenguinEggUndiscovered",
+      "PinnacaridEggUndiscovered",
+      "RockPuncherEggUndiscovered",
+      "SquidSharkEggUndiscovered",
+      "TitanHolefishEggUndiscovered",
+      "TrivalveBlueEggUndiscovered",
+      "TrivalveYellowEggUndiscovered",
+      "BonesharkEggUndiscovered",
+      "JumperEggUndiscovered"
     ]
   },
   {
-    "Category": "PrawnSuit Upgrades",
+    "Category": "Alterra Artifacts",
     "Types": [
-      2128,
-      2129,
-      2116,
-      2121,
-      2115,
-      2120,
-      2117,
-      2122
-    ]
-  },
-  {
-    "Category": "Cyclops Upgrades",
-    "Types": [
-      1554,
-      1555,
-      1537,
-      1538,
-      1558,
-      1553,
-      1551,
-      1552,
-      1557
+      "ArcadeGorgetoy",
+      "Cap1",
+      "Cap2",
+      "LEDLightFragment",
+      "StarshipSouvenir",
+      "LuggageBag"
     ]
   },
   {
     "Category": "Torpedoes",
     "Types": [
-      2119,
-      2111
+      "GasTorpedo",
+      "WhirlpoolTorpedo"
     ]
   },
   {
-    "Category": "Alterra Stuff",
+    "Category": "Scanner Room Upgrades",
     "Types": [
-      1816,
-      1817,
-      1818,
-      1808,
-      1814,
-      1815,
-      1809,
-      1810,
-      1811,
-      1143,
-      1823,
-      6005,
-      1824,
-      1825,
-      1826,
-      1827
+      "MapRoomUpgradeScanRange",
+      "MapRoomUpgradeScanSpeed",
+      "MapRoomCamera"
+    ]
+  },
+  {
+    "Category": "Story Items",
+    "Types": [
+      "PrecursorKey_Blue",
+      "PrecursorKey_Orange",
+      "PrecursorKey_Purple",
+      "PrecursorKey_Red",
+      "PrecursorKey_White",
+      "PrecursorNPCOrgans",
+      "PrecursorNPCTissue",
+      "PrecursorNPCSkeleton",
+      "PrecursorNPCComputerCore",
+      "FrozenCreatureAntidote",
+      "RadioTowerPPU",
+      "RadioTowerTOM",
+      "SpyPenguinMap"
+    ]
+  },
+  {
+    "Category": "Water",
+    "Types": [
+      "BigFilteredWater",
+      "Coffee",
+      "DisinfectedWater",
+      "FilteredWater",
+      "WaterFiltrationSuitWater"
+    ]
+  },
+  {
+    "Category": "Food",
+    "Types": [
+      "CookedBladderfish",
+      "CookedBoomerang",
+      "CookedArcticPeeper",
+      "CookedArrowRay",
+      "CookedDiscusFish",
+      "CookedHoopfish",
+      "CookedFeatherFish",
+      "CookedFeatherFishRed",
+      "CookedNootFish",
+      "CookedSpinnerfish",
+      "CookedSymbiote",
+      "CookedTriops",
+      "CookedSpinefish",
+      "CuredBladderfish",
+      "CuredBoomerang",
+      "CuredArrowRay",
+      "CuredDiscusFish",
+      "CuredFeatherFish",
+      "CuredHoopfish",
+      "CuredFeatherFishRed",
+      "CuredNootFish",
+      "CuredSpinnerfish",
+      "CuredSymbiote",
+      "CuredTriops",
+      "CuredSpinefish",
+      "NutrientBlock",
+      "BulboTreePiece",
+      "HangingFruit",
+      "Melon",
+      "PurpleVegetable",
+      "Snack1",
+      "Snack2",
+      "Snack3",
+      "SpicyFruitSalad",
+      "CuredArcticPeeper"
+    ]
+  },
+  {
+    "Category": "Lab Equipment",
+    "Types": [
+      "LabEquipment1",
+      "LabEquipment2",
+      "LabEquipment3",
+      "LabContainer",
+      "LabContainer2",
+      "LabContainer3"
+    ]
+  },
+  {
+    "Category": "Posters",
+    "Types": [
+      "Poster",
+      "PosterAurora",
+      "PosterExoSuit1",
+      "PosterExoSuit2",
+      "PosterSpyPenguin",
+      "PosterSeatruck",
+      "PosterSeatruck2",
+      "PosterMercury",
+      "PosterMotivational",
+      "PosterMotivational2",
+      "PosterMotivational3",
+      "PosterJeremiahNoBirds",
+      "PosterSpyPenguinConcepts",
+      "PosterSpyPenguinBlueprint",
+      "PosterParvan",
+      "PosterBunkerCommunity",
+      "PosterHangInThere",
+      "PosterBoardgame",
+      "PosterZetaRollerDerby",
+      "PictureSamHand",
+      "PictureSamDanielleHappy",
+      "PictureVinhBiologyArt",
+      "PictureDanielleAbstractArt",
+      "PosterLilArchitect",
+      "PictureLilKids1",
+      "PictureFredPengling",
+      "PictureVinhPostcard",
+      "PictureSamPotato",
+      "EmmanuelPendulum",
+      "FredShavingKit",
+      "PicturePotatoPortrait",
+      "PictureLilKids2",
+      "PosterVesper",
+      "SamNecklace",
+      "PosterAlterraBounty"
+    ]
+  },
+  {
+    "Category": "Moreingots",
+    "Types": [
+      "MIGold",
+      "MISGold",
+      "MIDiamond",
+      "MISDiamond",
+      "MILithium",
+      "MISLithium",
+      "MICopper",
+      "MISCopper",
+      "MILead",
+      "MISLead",
+      "MISSilver",
+      "MIMagnetite",
+      "MISMagnetite",
+      "MINickel",
+      "MIKyanite",
+      "MIRuby",
+      "MIUraninite",
+      "MIIon",
+      "MIFibermesh",
+      "MIQuartz",
+      "MISalt",
+      "MISSalt",
+      "MISulphur",
+      "MISSulphur",
+      "MISBall",
+      "MISSBall",
+      "MIComputerchip",
+      "MISComputerchip",
+      "MICopperwire",
+      "MIWirekit",
+      "MIAdvwirekit",
+      "MIBleachjug",
+      "MILubricantjug",
+      "MIPjug",
+      "MIPbarrel",
+      "MISPbarrel",
+      "MIAcidjug",
+      "MIBenzenejug",
+      "MIGallonWater",
+      "MIS5GallonWater",
+      "MIAerosheet",
+      "MIArmidfiber",
+      "MISilicone",
+      "MISSilicone",
+      "MIEnameled",
+      "MIGlass",
+      "MIDeepLilypad",
+      "MICoral",
+      "MITable",
+      "MICreepp",
+      "MISeed",
+      "MIWhite",
+      "MIbigfilteredwater",
+      "MISTitanium",
+      "PIPlasteel",
+      "MISPlasteel",
+      "MISSnowstalker",
+      "MIGenericribbon",
+      "MISpore",
+      "MIPRoot",
+      "MISSalad",
+      "MIClip"
+    ]
+  },
+  {
+    "Category": "Vehicle Upgrades",
+    "Types": [
+      "SeaTruckUpgradeAfterburner",
+      "SeaTruckUpgradeHull1",
+      "SeaTruckUpgradeHull2",
+      "SeaTruckUpgradeHull3",
+      "SeaTruckUpgradeHorsePower",
+      "SeaTruckUpgradePerimeterDefense",
+      "SeaTruckUpgradeEnergyEfficiency",
+      "SeamothElectricalDefense",
+      "SeamothReinforcementModule",
+      "SeamothSolarCharge",
+      "SeamothSonarModule",
+      "SeamothTorpedoModule",
+      "HullReinforcementModule",
+      "PowerUpgradeModule",
+      "VehicleArmorPlating",
+      "VehicleHullModule1",
+      "VehicleHullModule2",
+      "VehicleHullModule3",
+      "VehiclePowerUpgradeModule",
+      "VehicleStorageModule",
+      "ExoHullModule1",
+      "ExoHullModule2",
+      "ExosuitDrillArmModule",
+      "ExosuitGrapplingArmModule",
+      "ExosuitJetUpgradeModule",
+      "ExosuitPropulsionArmModule",
+      "ExosuitThermalReactorModule",
+      "ExosuitTorpedoArmModule",
+      "CustomVehiclePowerUpgradeModule",
+      "SeaTruckUpgradeThruster",
+      "SeaTruckArmorMK1",
+      "SeaTruckArmorMK2",
+      "SeaTruckArmorMK3",
+      "SeaTruckDepthMK4",
+      "SeaTruckDepthMK5",
+      "SeaTruckDepthMK6",
+      "SeaTruckSpeedMK1",
+      "SeaTruckSpeedMK2",
+      "SeaTruckSpeedMK3",
+      "SeatruckSolar",
+      "SeatruckThermal",
+      "SeaTruckClawArm",
+      "SeaTruckDrillArm",
+      "SeaTruckGrapplingArm",
+      "SeaTruckPropulsionArm",
+      "SeaTruckTorpedoArm",
+      "SeaTruckScannerModule",
+      "SeaTruckScannerHUDChip",
+      "SeaTruckScannerHUDChipUpgrade",
+      "SeaTruckStorage",
+      "CyclopsHullModule1",
+      "CyclopsHullModule2",
+      "CyclopsHullModule3",
+      "CyclopsShieldModule",
+      "CyclopsSonarModule",
+      "CyclopsSeamothRepairModule",
+      "CyclopsDecoyModule",
+      "CyclopsFireSuppressionModule",
+      "CyclopsThermalReactorModule",
+      "HoverbikeJumpModule",
+      "HoverbikeIceWormReductionModule",
+      "ExosuitClawArmModule"
     ]
   }
 ]
